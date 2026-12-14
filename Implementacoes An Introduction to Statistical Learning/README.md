@@ -26,6 +26,32 @@ O repositório está dividido em 11 diretórios, organizados de acordo com os t�
 | 10 - Deep Learning | Fundamentos de redes neurais artificiais e modelos de Deep Learning. |
 | 11 - Aprendizado Não Supervisionado | Métodos de clustering e análise de agrupamentos. |
 
+## Visualização dos Resultados
+
+A seguir, são apresentados alguns resultados obtidos durante as implementações dos métodos estudados.
+
+### Regressão Linear
+
+![Resultados de Regressão Linear](figures/regression_comparison.png)
+
+### Métodos de Classificação
+
+![Resultados de Classificação 1](figures/confusion_matrix.png)
+
+![Resultados de Classificação 2](figures/ROC_curve.png)
+
+### Deep Learning
+
+![Resultados de Deep Learning 1](figures/deep_learning.png)
+
+![Resultados de Deep Learning 2](figures/cm_mnist.png)
+
+### Aprendizado Não Supervisionado
+
+![Resultados de Clustering](figures/clustering_results.png)
+
+Para uma análise detalhada das metodologias, experimentos e resultados, consulte os relatórios em PDF disponíveis nos respectivos diretórios.
+
 ## Organização dos diretórios
 
 Cada diretório contém os materiais referentes ao respectivo tópico:
